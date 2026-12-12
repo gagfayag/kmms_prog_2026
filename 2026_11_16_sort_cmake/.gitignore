@@ -1,0 +1,4 @@
+build/
+lib/
+*.md
+.DS_Store
